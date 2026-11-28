@@ -1,10 +1,20 @@
 {
-  "name": "${PROJECT_NAME}",
+  "name": "julebord-jeopardy",
   "version": "1.0.0",
-  "description": "",
-  "main": "index.js",
+  "description": "Jeopardy-style Christmas quiz with phone buzzers, for the julebord",
+  "main": "server.js",
+  "private": true,
   "scripts": {
-    "test": "echo \"Error: no test specified\" && exit 1"
+    "start": "node server.js",
+    "local": "node server.js --no-tunnel",
+    "stop": "node stop.js"
   },
-  "private": true
+  "engines": {
+    "node": ">=18"
+  },
+  "dependencies": {
+    "express": "^5.3.0",
+    "qrcode": "^1.5.4",
+    "socket.io": "^4.8.4"
+  }
 }

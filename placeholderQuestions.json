@@ -1,0 +1,163 @@
+{
+  "_howToEdit": "Change the text inside the quotes. Keep all quotes, commas and brackets. Every category needs a name and a list of questions; every question needs a value, a question and an answer. You can add or remove categories and questions: the board adapts. See README.md for details.",
+  "title": "Julebord Quiz",
+  "dailyDoubles": 2,
+  "jackpots": 1,
+  "categories": [
+    {
+      "name": "Category 1",
+      "questions": [
+        {
+          "value": 100,
+          "question": "Placeholder question: Category 1 for 100 points. Replace this text with your question.",
+          "answer": "Placeholder answer (Category 1, 100)"
+        },
+        {
+          "value": 200,
+          "question": "Placeholder question: Category 1 for 200 points. Replace this text with your question.",
+          "answer": "Placeholder answer (Category 1, 200)"
+        },
+        {
+          "value": 300,
+          "question": "Placeholder question: Category 1 for 300 points. Replace this text with your question.",
+          "answer": "Placeholder answer (Category 1, 300)"
+        },
+        {
+          "value": 400,
+          "question": "Placeholder question: Category 1 for 400 points. Replace this text with your question.",
+          "answer": "Placeholder answer (Category 1, 400)"
+        },
+        {
+          "value": 500,
+          "question": "Placeholder question: Category 1 for 500 points. Replace this text with your question.",
+          "answer": "Placeholder answer (Category 1, 500)"
+        }
+      ]
+    },
+    {
+      "name": "Category 2",
+      "questions": [
+        {
+          "value": 100,
+          "question": "Placeholder question: Category 2 for 100 points. Replace this text with your question.",
+          "answer": "Placeholder answer (Category 2, 100)"
+        },
+        {
+          "value": 200,
+          "question": "Placeholder question: Category 2 for 200 points. Replace this text with your question.",
+          "answer": "Placeholder answer (Category 2, 200)"
+        },
+        {
+          "value": 300,
+          "question": "Placeholder question: Category 2 for 300 points. Replace this text with your question.",
+          "answer": "Placeholder answer (Category 2, 300)"
+        },
+        {
+          "value": 400,
+          "question": "Placeholder question: Category 2 for 400 points. Replace this text with your question.",
+          "answer": "Placeholder answer (Category 2, 400)"
+        },
+        {
+          "value": 500,
+          "question": "Placeholder question: Category 2 for 500 points. Replace this text with your question.",
+          "answer": "Placeholder answer (Category 2, 500)"
+        }
+      ]
+    },
+    {
+      "name": "Category 3",
+      "questions": [
+        {
+          "value": 100,
+          "question": "Placeholder question: Category 3 for 100 points. Replace this text with your question.",
+          "answer": "Placeholder answer (Category 3, 100)"
+        },
+        {
+          "value": 200,
+          "question": "Placeholder question: Category 3 for 200 points. Replace this text with your question.",
+          "answer": "Placeholder answer (Category 3, 200)"
+        },
+        {
+          "value": 300,
+          "question": "Placeholder question: Category 3 for 300 points. Replace this text with your question.",
+          "answer": "Placeholder answer (Category 3, 300)"
+        },
+        {
+          "value": 400,
+          "question": "Placeholder question: Category 3 for 400 points. Replace this text with your question.",
+          "answer": "Placeholder answer (Category 3, 400)"
+        },
+        {
+          "value": 500,
+          "question": "Placeholder question: Category 3 for 500 points. Replace this text with your question.",
+          "answer": "Placeholder answer (Category 3, 500)"
+        }
+      ]
+    },
+    {
+      "name": "Category 4",
+      "questions": [
+        {
+          "value": 100,
+          "question": "Placeholder question: Category 4 for 100 points. Replace this text with your question.",
+          "answer": "Placeholder answer (Category 4, 100)"
+        },
+        {
+          "value": 200,
+          "question": "Placeholder question: Category 4 for 200 points. Replace this text with your question.",
+          "answer": "Placeholder answer (Category 4, 200)"
+        },
+        {
+          "value": 300,
+          "question": "Placeholder question: Category 4 for 300 points. Replace this text with your question.",
+          "answer": "Placeholder answer (Category 4, 300)"
+        },
+        {
+          "value": 400,
+          "question": "Placeholder question: Category 4 for 400 points. Replace this text with your question.",
+          "answer": "Placeholder answer (Category 4, 400)"
+        },
+        {
+          "value": 500,
+          "question": "Placeholder question: Category 4 for 500 points. Replace this text with your question.",
+          "answer": "Placeholder answer (Category 4, 500)"
+        }
+      ]
+    },
+    {
+      "name": "Category 5",
+      "questions": [
+        {
+          "value": 100,
+          "question": "Placeholder question: Category 5 for 100 points. Replace this text with your question.",
+          "answer": "Placeholder answer (Category 5, 100)"
+        },
+        {
+          "value": 200,
+          "question": "Placeholder question: Category 5 for 200 points. Replace this text with your question.",
+          "answer": "Placeholder answer (Category 5, 200)"
+        },
+        {
+          "value": 300,
+          "question": "Placeholder question: Category 5 for 300 points. Replace this text with your question.",
+          "answer": "Placeholder answer (Category 5, 300)"
+        },
+        {
+          "value": 400,
+          "question": "Placeholder question: Category 5 for 400 points. Replace this text with your question.",
+          "answer": "Placeholder answer (Category 5, 400)"
+        },
+        {
+          "value": 500,
+          "question": "Placeholder question: Category 5 for 500 points. Replace this text with your question.",
+          "answer": "Placeholder answer (Category 5, 500)"
+        }
+      ]
+    }
+  ],
+  "final": {
+    "category": "Final Round category",
+    "question": "Placeholder Final Round question. Replace this text with your question.",
+    "answer": "Placeholder Final Round answer"
+  }
+}

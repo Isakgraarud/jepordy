@@ -1,0 +1,163 @@
+{
+  "_howToEdit": "Change the text inside the quotes. Keep all quotes, commas and brackets. Every category needs a name and a list of questions; every question needs a value, a question and an answer. You can add or remove categories and questions: the board adapts. See README.md for details.",
+  "title": "Bursdag",
+  "dailyDoubles": 2,
+  "jackpots": 1,
+  "categories": [
+    {
+      "name": "Gjett sangen",
+      "questions": [
+        {
+          "value": 100,
+          "question": "🎵 Lydklipp: Hvilken sang er dette?",
+          "answer": "Iris – The Goo Goo Dolls"
+        },
+        {
+          "value": 200,
+          "question": "🎵 Lydklipp: Hvilken sang er dette?",
+          "answer": "Ungkar med dobbelseng – Vassendgutane"
+        },
+        {
+          "value": 300,
+          "question": "Utdrag fra sangen: Hvilken sang er dette?\n«LIM INN SANGTEKSTEN HER»",
+          "answer": "Bohemian Rhapsody – Queen"
+        },
+        {
+          "value": 400,
+          "question": "Hvilket album inneholder disse sangene?\n«Jeg bruker ikke kondom», «Jeg føler meg som Tshawe», «Jeg er lei meg», «Jeg gråter tårer i en manison»",
+          "answer": "Mars"
+        },
+        {
+          "value": 500,
+          "question": "Utdrag fra sangen: Hvilken sang er dette?\n«LIM INN SANGTEKSTEN HER»",
+          "answer": "FYLL INN SVARET HER"
+        }
+      ]
+    },
+    {
+      "name": "Mytologi og historie",
+      "questions": [
+        {
+          "value": 100,
+          "question": "Hva heter Odins store hall der krigere endte opp for å drikke og trene seg klare til Ragnarok?",
+          "answer": "Valhall"
+        },
+        {
+          "value": 200,
+          "question": "Hva heter den romerske krigsguden?",
+          "answer": "Mars"
+        },
+        {
+          "value": 300,
+          "question": "Hvilken skapning er halvt menneske og halvt okse?",
+          "answer": "Minotaur"
+        },
+        {
+          "value": 400,
+          "question": "Hvilken norsk by regnes som den eldste?",
+          "answer": "Tønsberg"
+        },
+        {
+          "value": 500,
+          "question": "Hva heter ravnene til Odin?",
+          "answer": "Hugin og Munin"
+        }
+      ]
+    },
+    {
+      "name": "Natur og vitenskap",
+      "questions": [
+        {
+          "value": 100,
+          "question": "Hva er den fjerde planeten fra sola?",
+          "answer": "Mars"
+        },
+        {
+          "value": 200,
+          "question": "Hva er det kjemiske symbolet for gull?",
+          "answer": "Au"
+        },
+        {
+          "value": 300,
+          "question": "Hva er det hardeste mineralet vi vet om?",
+          "answer": "Diamant"
+        },
+        {
+          "value": 400,
+          "question": "Hvilke pattedyr kan fly?",
+          "answer": "Flaggermus"
+        },
+        {
+          "value": 500,
+          "question": "Hva er fellesbetegnelsen for de sju grunnstoffene helium, neon, argon, krypton, xenon, radon og oganesson?",
+          "answer": "Edelgasser"
+        }
+      ]
+    },
+    {
+      "name": "Gåter",
+      "questions": [
+        {
+          "value": 100,
+          "question": "Hva veier mest, en kilo bly eller en kilo fjær?",
+          "answer": "De veier like mye"
+        },
+        {
+          "value": 200,
+          "question": "Hva kan du holde uten å ta på det?",
+          "answer": "Pusten"
+        },
+        {
+          "value": 300,
+          "question": "Hva er kun nyttig når du knuser det?",
+          "answer": "Et egg"
+        },
+        {
+          "value": 400,
+          "question": "Hva kan gå rundt en hage uten å bevege seg?",
+          "answer": "Et gjerde"
+        },
+        {
+          "value": 500,
+          "question": "Jeg er kjølig, stor, rød, søt og støvete. Hva er jeg?",
+          "answer": "Mars"
+        }
+      ]
+    },
+    {
+      "name": "Botanikk",
+      "questions": [
+        {
+          "value": 100,
+          "question": "Hvorfor besøker humler og bier blomster?",
+          "answer": "Pollinering"
+        },
+        {
+          "value": 200,
+          "question": "Hvordan sprer løvetannen seg?",
+          "answer": "Den blir til hvite dusker som blåses bort med vinden"
+        },
+        {
+          "value": 300,
+          "question": "Hvilke bær kaller svenskene «lingon»?",
+          "answer": "Tyttebær"
+        },
+        {
+          "value": 400,
+          "question": "Er det hannplanten eller hunnplanten som produserer multebær?",
+          "answer": "Hunnplanten"
+        },
+        {
+          "value": 500,
+          "question": "Hvilken måned er sitrusfruktene på sitt saftigste i Sør-Europa?",
+          "answer": "Mars"
+        }
+      ]
+    }
+  ],
+  "final": {
+    "category": "Høytids-TV",
+    "question": "I «Grevinnen og hovmesteren» snubler hovmesteren James gang på gang i det samme dyret. Hvilket dyr er det?",
+    "answer": "En tiger (tigerskinnsteppet med tigerhodet på gulvet)"
+  }
+}

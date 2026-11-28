@@ -1,0 +1,126 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <meta name="theme-color" content="#040b3a">
+  <meta name="robots" content="noindex">
+  <title>Host panel</title>
+  <link rel="stylesheet" href="/common.css">
+  <link rel="stylesheet" href="/host.css">
+</head>
+<body class="host">
+  <div id="offline" class="offline">Connecting to the game…</div>
+
+  <!-- 1. PIN login -->
+  <section id="view-login" class="login hidden">
+    <div class="login-box">
+      <div class="login-tree">🎄</div>
+      <h1>Host panel</h1>
+      <form id="login-form" autocomplete="off">
+        <label for="pin">PIN</label>
+        <input id="pin" type="password" inputmode="numeric" autocomplete="current-password" placeholder="••••">
+        <button type="submit" class="btn btn-gold">Log in</button>
+        <p id="login-error" class="error"></p>
+      </form>
+      <p class="muted small">The PIN is set in config.json (and shown in the Terminal when the server starts).</p>
+    </div>
+  </section>
+
+  <!-- 2. Control panel -->
+  <div id="view-panel" class="panel hidden">
+    <header class="host-top">
+      <strong id="h-title">Julebord Quiz</strong>
+      <span id="h-summary" class="muted"></span>
+    </header>
+
+    <main class="host-grid">
+      <div class="col">
+        <!-- What is happening right now + the buttons for it -->
+        <section class="card card-now">
+          <div id="now"></div>
+        </section>
+
+        <!-- The board -->
+        <section class="card">
+          <h2>Board <span class="muted small">tap a square to open it · ★ = Daily Double · $ = Jackpot</span></h2>
+          <div id="h-board" class="h-board"></div>
+        </section>
+      </div>
+
+      <div class="col">
+        <!-- Teams -->
+        <section class="card">
+          <h2>Teams</h2>
+          <div class="step-row">
+            <label for="step">Score step</label>
+            <input id="step" type="number" inputmode="numeric" min="1" placeholder="auto">
+            <span class="muted small">auto = value of the open question, otherwise 100</span>
+          </div>
+          <div id="h-teams" class="h-teams"></div>
+          <form id="add-team-form" class="inline-form" autocomplete="off">
+            <input id="add-team-name" maxlength="24" placeholder="Add a team without a phone">
+            <button type="submit" class="btn">Add</button>
+          </form>
+        </section>
+
+        <!-- Addresses -->
+        <section class="card">
+          <h2>Connection</h2>
+          <div id="h-net"></div>
+          <form id="url-form" class="inline-form" autocomplete="off">
+            <input id="url-input" placeholder="Paste https://….trycloudflare.com">
+            <button type="submit" class="btn">Use</button>
+            <button type="button" id="url-clear" class="btn btn-ghost">Clear</button>
+          </form>
+          <p class="muted small">Only paste an address if the QR code on the TV is wrong. Clear = use the detected address again.</p>
+        </section>
+
+        <!-- Settings -->
+        <section class="card">
+          <h2>Settings</h2>
+          <label class="toggle">
+            <input id="timer-toggle" type="checkbox">
+            <span id="timer-label">Countdown to answer</span>
+          </label>
+          <label class="toggle">
+            <input id="music-toggle" type="checkbox">
+            <span>Think music on the TV while teams think</span>
+          </label>
+          <form id="qfile-form" class="inline-form" autocomplete="off">
+            <label for="qfile-select" class="sr-only">Questions file</label>
+            <select id="qfile-select"></select>
+            <button type="submit" class="btn btn-gold">Switch questions</button>
+          </form>
+          <p class="muted small">Switching gives a fresh board; teams and scores are kept. Added a new .json file to the game folder? Tap Reload questions file to see it in the list.</p>
+          <div class="btn-row">
+            <button class="btn" data-action="reloadQuestions">Reload questions file</button>
+            <button class="btn btn-danger" data-action="reset">Reset game…</button>
+            <button class="btn btn-ghost" id="logout">Log out</button>
+          </div>
+          <p id="h-questions-file" class="muted small"></p>
+        </section>
+      </div>
+    </main>
+  </div>
+
+  <!-- Confirmation dialog -->
+  <div id="modal" class="modal hidden" role="dialog" aria-modal="true">
+    <div class="modal-box">
+      <h3 id="modal-title"></h3>
+      <p id="modal-text"></p>
+      <label id="modal-check-row" class="toggle hidden"><input id="modal-check" type="checkbox"><span id="modal-check-label"></span></label>
+      <div class="btn-row">
+        <button id="modal-cancel" class="btn btn-ghost">Cancel</button>
+        <button id="modal-ok" class="btn btn-danger">OK</button>
+      </div>
+    </div>
+  </div>
+
+  <div id="toast" class="toast hidden"></div>
+
+  <script src="/socket.io/socket.io.js"></script>
+  <script src="/common.js"></script>
+  <script src="/host.js"></script>
+</body>
+</html>

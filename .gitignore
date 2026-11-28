@@ -1,0 +1,13 @@
+# Installed packages (re-created by "npm install")
+node_modules/
+
+# Saved game state and logs (created while the game runs)
+state.json
+state.json.tmp
+state.broken-*.json
+cloudflared.log
+game.pid
+
+# macOS / editor files
+.DS_Store
+.idea/workspace.xml

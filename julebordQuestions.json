@@ -1,0 +1,133 @@
+{
+  "_howToEdit": "Change the text inside the quotes. Keep all quotes, commas and brackets. Every category needs a name and a list of questions; every question needs a value, a question and an answer. You can add or remove categories and questions: the board adapts. See README.md for details.",
+  "title": "Jeopardy",
+  "dailyDoubles": 2,
+  "jackpots": 1,
+  "categories": [
+    {
+      "name": "Jul",
+      "questions": [
+        {
+          "value": 100,
+          "question": "Hvor mange sorter julekaker skal man ha, ifølge gammel norsk tradisjon?",
+          "answer": "7 slag"
+        },
+        {
+          "value": 200,
+          "question": "Hvem skrev den kjente fortellingen «A Christmas Carol» om gjerrigknarken Scrooge?",
+          "answer": "Charles Dickens"
+        },
+        {
+          "value": 300,
+          "question": "Hvilket land regnes som opphavet til tradisjonen med pyntet juletre?",
+          "answer": "Tyskland"
+        },
+        {
+          "value": 400,
+          "question": "Hvilken by får hvert år et juletre fra Oslo som takk for hjelpen under andre verdenskrig?",
+          "answer": "London"
+        },
+        {
+          "value": 500,
+          "question": "Hvilken helgen er julenissen («Santa Claus») basert på?",
+          "answer": "Sankt Nikolas"
+        }
+      ]
+    },
+    {
+      "name": "Musikk",
+      "questions": [
+        {
+          "value": 100,
+          "question": "Hvor mange strenger har en vanlig gitar?",
+          "answer": "6"
+        },
+        {
+          "value": 200,
+          "question": "Hvilken norsk komponist skrev «I Dovregubbens hall»?",
+          "answer": "Edvard Grieg"
+        },
+        {
+          "value": 300,
+          "question": "Hvor mange linjer har notesystemet som noter skrives på?",
+          "answer": "5"
+        },
+        {
+          "value": 400,
+          "question": "Hvor mange tangenter har et vanlig piano?",
+          "answer": "88"
+        },
+        {
+          "value": 500,
+          "question": "Hvilken kjent komponist fortsatte å skrive musikk selv om han ble døv?",
+          "answer": "Ludwig van Beethoven"
+        }
+      ]
+    },
+    {
+      "name": "Smartere enn en 5.-klassing",
+      "questions": [
+        {
+          "value": 100,
+          "question": "Hvor mange grader blir det til sammen når du legger sammen vinklene i TO trekanter?",
+          "answer": "360"
+        },
+        {
+          "value": 200,
+          "question": "Hva kaller vi et helt tall større enn 1 som bare kan deles på 1 og seg selv?",
+          "answer": "Primtall"
+        },
+        {
+          "value": 300,
+          "question": "Hvem ble Norges konge da Norge ble selvstendig fra Sverige i 1905?",
+          "answer": "Haakon VII"
+        },
+        {
+          "value": 400,
+          "question": "Hva heter hovedstaden i Australia?",
+          "answer": "Canberra"
+        },
+        {
+          "value": 500,
+          "question": "Hva heter delen av cellen som kalles cellens «kraftverk» eller «motor», fordi den lager energi?",
+          "answer": "Mitokondrien/mitokondriene"
+        }
+      ]
+    },
+    {
+      "name": "Gåter",
+      "questions": [
+        {
+          "value": 100,
+          "question": "Hva blir våtere jo mer det tørker?",
+          "answer": "Et håndkle"
+        },
+        {
+          "value": 200,
+          "question": "Annas mor har tre barn. De heter Ole, Dole og …?",
+          "answer": "Anna"
+        },
+        {
+          "value": 300,
+          "question": "En flaske og en kork koster 110 kr til sammen. Flasken koster 100 kr mer enn korken. Hva koster korken?",
+          "answer": "5 kr (flasken koster 105 kr)"
+        },
+        {
+          "value": 400,
+          "question": "I en innsjø vokser det vannliljer, og hver dag dobles de i antall. Etter 48 dager dekker de hele innsjøen. Etter hvor mange dager dekket de halve innsjøen?",
+          "answer": "47 dager"
+        },
+        {
+          "value": 500,
+          "question": "5 maskiner lager 5 dingser på 5 minutter. Hvor lang tid bruker 100 maskiner på å lage 100 dingser?",
+          "answer": "5 minutter (hver maskin lager én dings på 5 minutter)"
+        }
+      ]
+    }
+  ],
+  "final": {
+    "category": "Høytids-TV",
+    "question": "I «Grevinnen og hovmesteren» snubler hovmesteren James gang på gang i det samme dyret. Hvilket dyr er det?",
+    "answer": "En tiger (tigerskinnsteppet med tigerhodet på gulvet)"
+  }
+}

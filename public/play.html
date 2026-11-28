@@ -1,0 +1,76 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <!-- No zooming: double-tapping the buzzer must never zoom the page -->
+  <meta name="viewport" content="width=device-width, initial-scale=1, maximum-scale=1, user-scalable=no, viewport-fit=cover">
+  <meta name="theme-color" content="#040b3a">
+  <meta name="apple-mobile-web-app-capable" content="yes">
+  <title>Buzzer</title>
+  <link rel="stylesheet" href="/common.css">
+  <link rel="stylesheet" href="/play.css">
+</head>
+<body class="play">
+  <canvas id="snow" class="snow"></canvas>
+  <div id="offline" class="offline">Connecting to the game…</div>
+
+  <!-- 1. Join -->
+  <section id="view-join" class="join hidden">
+    <div class="join-tree">🎄</div>
+    <h1 class="join-title" id="join-title">Julebord Quiz</h1>
+    <form id="join-form" autocomplete="off">
+      <label for="team-name">Your team name</label>
+      <input id="team-name" maxlength="24" autocapitalize="words" autocorrect="off" spellcheck="false" enterkeyhint="go" placeholder="e.g. The Reindeers">
+      <button type="submit" id="join-btn" class="btn-gold">Join the game</button>
+      <p id="join-error" class="error"></p>
+    </form>
+    <p class="join-hint">One phone per team. Keep this page open during the game.</p>
+  </section>
+
+  <!-- 2. The game -->
+  <section id="view-game" class="game hidden">
+    <header class="team-bar">
+      <span id="my-name" class="my-name"></span>
+      <span id="my-score" class="my-score"></span>
+    </header>
+
+    <!-- The big buzzer -->
+    <button id="buzzer" class="buzzer state-idle" type="button">
+      <span id="buzzer-main" class="buzzer-main">Get ready</span>
+      <span id="buzzer-sub" class="buzzer-sub"></span>
+    </button>
+
+    <!-- Final Round: wager -->
+    <form id="final-wager" class="final-panel hidden" autocomplete="off">
+      <div class="final-label">⭐ Final Round</div>
+      <div class="final-category" id="fw-category"></div>
+      <label for="fw-input" id="fw-label">Your wager</label>
+      <input id="fw-input" type="number" inputmode="numeric" min="0" step="1">
+      <button type="submit" class="btn-gold" id="fw-btn">Lock in wager</button>
+      <p id="fw-status" class="final-status"></p>
+    </form>
+
+    <!-- Final Round: answer -->
+    <form id="final-answer" class="final-panel hidden" autocomplete="off">
+      <div class="final-label">⭐ Final Round <span id="fa-timer" class="fa-timer"></span></div>
+      <div class="final-question" id="fa-question"></div>
+      <label for="fa-input">Your answer</label>
+      <textarea id="fa-input" rows="3" maxlength="200" autocapitalize="sentences"></textarea>
+      <button type="submit" class="btn-gold">Send answer</button>
+      <p id="fa-status" class="final-status"></p>
+    </form>
+
+    <!-- Final Round: waiting -->
+    <div id="final-wait" class="final-panel hidden">
+      <div class="final-label">⭐ Final Round</div>
+      <div class="final-wait-text" id="fwait-text">Answers are locked. Watch the screen!</div>
+      <div class="final-wait-sub" id="fwait-sub"></div>
+    </div>
+  </section>
+
+  <script src="/socket.io/socket.io.js"></script>
+  <script src="/common.js"></script>
+  <script src="/snow.js"></script>
+  <script src="/play.js"></script>
+</body>
+</html>

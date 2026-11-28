@@ -1,0 +1,9 @@
+{
+  "port": 3000,
+  "hostPin": "1234",
+  "questionsFile": "julebordQuestions.json",
+  "answerSeconds": 10,
+  "finalSeconds": 30,
+  "earlyBuzzLockoutMs": 2000,
+  "jackpotMaxWager": 500
+}

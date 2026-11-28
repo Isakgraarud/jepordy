@@ -1,0 +1,103 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Big screen</title>
+  <link rel="stylesheet" href="/common.css">
+  <link rel="stylesheet" href="/screen.css">
+</head>
+<body class="screen">
+  <canvas id="snow" class="snow"></canvas>
+
+  <div id="app">
+    <!-- Top: title (the join QR code is only shown on the join screen) -->
+    <header class="topbar">
+      <div class="title"><span class="star">★</span><span id="title">Hyggkom Julebord</span><span class="star">★</span></div>
+    </header>
+
+    <main id="main">
+      <!-- Join screen with a big QR code -->
+
+      <section id="view-lobby" class="view">
+        <div class="lobby">
+          <div id="lobby-qr" class="lobby-qr"></div>
+          <div class="lobby-info">
+            <h1>Scan to join!</h1>
+            <p class="lobby-step">One phone per team. Pick a team name and keep the page open.</p>
+            <p id="lobby-url" class="lobby-url"></p>
+            <p id="lobby-lan" class="lobby-lan"></p>
+            <div id="lobby-teams" class="lobby-teams"></div>
+          </div>
+        </div>
+      </section>
+      <!-- The board -->
+      <section id="view-board" class="view">
+        <div id="board" class="board"></div>
+      </section>
+
+      <!-- One question, full screen -->
+      <section id="view-question" class="view">
+        <div class="q-head"><span id="q-category"></span><span id="q-value"></span></div>
+        <div class="q-body"><div id="q-text" class="q-text"></div></div>
+        <div id="q-answer" class="q-answer hidden"></div>
+        <div id="q-status" class="q-status"></div>
+      </section>
+
+      <!-- Daily Double / Jackpot splash -->
+      <section id="view-dd" class="view">
+        <div id="dd-splash" class="dd-splash">
+          <div class="dd-burst"></div>
+          <div class="dd-content">
+            <div id="dd-title" class="dd-title">Daily Double</div>
+            <div id="dd-category" class="dd-category"></div>
+            <div id="dd-info" class="dd-info"></div>
+          </div>
+        </div>
+      </section>
+
+      <!-- Final Round -->
+      <section id="view-final" class="view">
+        <div id="final" class="final"></div>
+      </section>
+
+      <!-- Countdown bar (after a buzz, and in the Final Round) -->
+      <div id="timer" class="timer hidden">
+        <div class="timer-track"><div id="timer-bar" class="timer-bar"></div></div>
+        <span id="timer-num" class="timer-num"></span>
+      </div>
+    </main>
+
+    <!-- Scores -->
+    <footer id="scoreboard" class="scoreboard"></footer>
+  </div>
+
+  <!-- Big "who buzzed" flash -->
+  <div id="buzz-flash" class="buzz-flash hidden">
+    <div class="ring"></div>
+    <div class="ring ring2"></div>
+    <div id="buzz-name" class="buzz-name"></div>
+  </div>
+
+  <canvas id="confetti" class="snow confetti"></canvas>
+  <div id="toasts" class="toasts"></div>
+  <div id="offline" class="offline">Connecting to the game server…</div>
+
+  <!-- First click: turns on sound + full screen -->
+  <div id="start" class="start-overlay">
+    <div>
+      <div class="start-tree">🎄</div>
+      <h1 id="start-title">Julebord Quiz</h1>
+      <p>Click anywhere to start</p>
+      <p class="start-small">This turns on sound and full screen. Press F any time to switch full screen on or off.</p>
+      <p id="start-keys" class="start-small"></p>
+    </div>
+  </div>
+
+  <script src="/socket.io/socket.io.js"></script>
+  <script src="/common.js"></script>
+  <script src="/sounds.js"></script>
+  <script src="/snow.js"></script>
+  <script src="/screen.js"></script>
+</body>
+</html>
